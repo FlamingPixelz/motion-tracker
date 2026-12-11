@@ -293,6 +293,8 @@ import QtQuick.Controls
                                 anchors.leftMargin: 5
                                 width: 285
                                 placeholderText: "Alias"
+                                maximumLength: 30 // Truncate text
+
                                 font.pixelSize: 12
                                 font.family: root.fontFamily
                                 // Press Enter 
